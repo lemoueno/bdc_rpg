@@ -1,3 +1,4 @@
+
 class Personnage:
     def __init__(self, nom, classe, niveau, points_de_vie, force, intelligence ):
         self.nom = nom
@@ -6,14 +7,17 @@ class Personnage:
         self.points_de_vie = points_de_vie
         self.force = force
         self.intelligence = intelligence
+        self.en_vie = True
 
     def afficher_info(self):
+        etat = "En vie" if self.en_vie else "Mort"
         print(f"Nom: {self.nom}")
         print(f"Classe: {self.classe}")
         print(f"Niveau: {self.niveau}")
         print(f"Points de vie: {self.points_de_vie}")
         print(f"Force: {self.force}")
         print(f"intelligence: {self.intelligence}")
+        
 
     def attaquer(self, cible):
         print(f"{self.nom} attaque {cible.nom}!")
